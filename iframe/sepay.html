@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Accept a payment</title>
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            background: #ffffff;
+        }
+    </style>
+    <meta name="author" content="santran686@gmail.com">
+    <meta name="author" content="chainplatform.net">
+</head>
+
+<body>
+    <form method="POST" action="" id="sepay-payment-form" style="margin: 0px; padding: 0px; border: 0px solid #FFFFFF;">
+        <button type="submit">Proceed to Payment</button>
+    </form>
+
+    <script>
+        const parsedUrl = new URL(window.location.href);
+        const form = document.getElementById("sepay-payment-form");
+        const actionUrl = parsedUrl.searchParams.get("action_url") || "https://pay-sandbox.sepay.vn/v1/checkout/init";
+
+        form.action = actionUrl;
+
+        parsedUrl.searchParams.forEach((value, key) => {
+            if (key === "action_url") return;
+
+            const input = document.createElement("input");
+            input.type = "hidden";
+            input.name = key;
+            input.value = value;
+
+            form.insertBefore(input, form.querySelector("button"));
+        });
+
+        form.submit();
+    </script>
+</body>
+
+</html>

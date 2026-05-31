@@ -1,0 +1,29 @@
+{
+  "name": "@chainplatform/sepay",
+  "version": "0.0.1",
+  "description": "Use SePay Checkout in React Native and React Native Web through a WebView-based integration. Supports Android, iOS, and Web without ejecting.",
+  "main": "index.js",
+  "devDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "react-native-web": "*"
+  },
+  "author": "Chain Platform <santran686@gmail.com> (https://chainplatform.net/)",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "react-native",
+    "react-native-web",
+    "react-native-webview",
+    "react-native-sepay-payment-webview",
+    "react-native-payment-webview",
+    "react-native-sepay-payment",
+    "react-native-sepay"
+  ],
+  "homepage": "https://github.com/ChainPlatform/react-native-sepay-payment-webview",
+  "bugs": "https://github.com/ChainPlatform/react-native-sepay-payment-webview/issues",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/ChainPlatform/react-native-sepay-payment-webview.git"
+  }
+}
